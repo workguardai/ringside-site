@@ -15,6 +15,8 @@ window.RINGSIDE_CONFIG = {
   // Where the contact form is sent: Ringside Scout's inbound endpoint. If empty, the form opens
   // the visitor's email app instead.
   inboundUrl: "https://scout.urawise.eu/api/inbound",
+  // Where Ringside is based, shown in the hero and the contact section
+  location: "Plaça del Mercat 24, El Clot, Barcelona",
   // GA4 measurement ID (own Ringside property)
   ga4Id: "G-V2EL07BWHQ",
   // Legal identification, shown in the footer and the privacy policy

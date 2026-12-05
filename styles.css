@@ -97,6 +97,7 @@ p { margin: 0; }
 .hero-grid { display: grid; gap: 48px; align-items: center; }
 @media (min-width: 980px) { .hero-grid { grid-template-columns: 1.05fr .95fr; gap: 56px; } }
 .lead { font-size: clamp(17px, 2vw, 19px); color: var(--text-2); max-width: 54ch; margin-top: 24px; }
+.based { margin-top: 14px; font-size: 14px; color: var(--muted); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 36px; }
 
 /* Illustration */

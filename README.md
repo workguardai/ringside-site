@@ -6,7 +6,7 @@ Static HTML/CSS/JS with no build step, no database and no secrets. Deployed on V
 | --- | --- |
 | `index.html` | The page (English only): offer, how it works, examples, pricing, contact form |
 | `privacy.html` | Privacy policy, served at `/privacy` (draft, to be reviewed by a gestor) |
-| `config.js` | **Your settings**: contact email, calendar link, prices, WhatsApp, form endpoint, GA4 ID, legal details |
+| `config.js` | **Your settings**: contact email, calendar link, prices, WhatsApp, form endpoint, location, GA4 ID, legal details |
 | `site.js` | Fills values from `config.js` into both pages (prices, email, legal details, year) |
 | `main.js` | Booking/email/WhatsApp links, the contact form (sent to Ringside Scout, email fallback, spam field), GA4 after consent |
 | `styles.css` | Dark theme: near-black, lime accent, 1px lines |
@@ -33,7 +33,7 @@ While a value is still in [brackets], it shows as-is on the page and links that 
 3. `setupPrice` → `[SETUP_PRICE]` and `monthlyPrice` → `[MONTHLY_PRICE]`: the Pricing section
 4. `whatsappNumber` → `[WHATSAPP NUMBER]`: the WhatsApp button appears only once this is set
 
-Legal details (`legal` in `config.js`) feed the footer and the privacy page. The privacy policy itself still needs a gestor's review.
+`location` in `config.js` (Plaça del Mercat 24, El Clot, Barcelona) is shown in the hero and the contact section. Legal details (`legal` in `config.js`) feed the footer and the privacy page. The privacy policy itself still needs a gestor's review.
 
 ## Analytics
 
