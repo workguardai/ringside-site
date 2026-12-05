@@ -16,16 +16,19 @@ window.RINGSIDE_CONFIG = {
   // Where the contact form is sent: RingSide Scout's inbound endpoint. If empty, the form opens
   // the visitor's email app instead.
   inboundUrl: "https://scout.urawise.eu/api/inbound",
-  // Where RingSide is based, shown in the hero and the contact section
-  location: "Plaça del Mercat 24, El Clot, Barcelona",
+  // Headquarters: the one street address used on the site (hero, contact section, footer, privacy policy)
+  location: "Plaça del Mercat 24, Barcelona",
+  // Second city RingSide works from (city only, no street address)
+  alsoIn: "Lisbon",
   // GA4 measurement ID (own RingSide property)
   ga4Id: "G-V2EL07BWHQ",
   // Legal identification, shown in the footer and the privacy policy
   legal: {
     name: "Urawise",
     form: "sole trader",
-    taxId: "Portuguese NIF 335038131",
-    address: "Avda. Francesc Botey 51, Sant Adrià de Besòs (Barcelona)",
-    country: "Spain"
+    registeredIn: "Portugal",
+    taxId: "NIF 335038131",
+    // Shown in the privacy policy after the legal identification
+    note: "RingSide also works from Lisbon. The business was first registered in Portugal and its registration is being transferred to Spain; until then it trades under its Portuguese tax number. That is also why the WhatsApp number is Portuguese (+351)."
   }
 };

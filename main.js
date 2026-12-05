@@ -28,6 +28,10 @@
     a.href = 'https://wa.me/' + cfg.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent("Hi, I'd like a free ad audit from RingSide.");
     a.hidden = false;
   });
+  // The note explaining the +351 number shows only while the WhatsApp number is Portuguese
+  document.querySelectorAll('[data-whatsapp-note]').forEach(function (p) {
+    p.hidden = !(isSet(cfg.whatsappNumber) && cfg.whatsappNumber.replace(/\D/g, '').indexOf('351') === 0);
+  });
 
   /* ---------- Contact form: sent to RingSide Scout, email as the fallback ---------- */
   var form = document.getElementById('contact-form');

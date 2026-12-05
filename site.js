@@ -23,8 +23,9 @@
   });
 
   // Legal identification
-  fill('[data-legal-footer]', 'RingSide is a service of ' + legal.name + ', ' + legal.form + ', ' + legal.taxId + ' · ' + legal.address);
-  fill('[data-legal-full]', 'RingSide is a service of ' + legal.name + ', ' + legal.form + ' with ' + legal.taxId + ', ' + legal.address + ', ' + legal.country + '.');
+  // One street address for everything: cfg.location (headquarters)
+  fill('[data-legal-footer]', 'RingSide is a service of ' + legal.name + ', ' + legal.form + ' registered in ' + legal.registeredIn + ' (' + legal.taxId + ') · Headquarters: ' + cfg.location + ', Spain');
+  fill('[data-legal-full]', 'RingSide is a service of ' + legal.name + ', a ' + legal.form + ' registered in ' + legal.registeredIn + ' with ' + legal.taxId + ', with its headquarters at ' + cfg.location + ', Spain. ' + (legal.note || ''));
 
   fill('[data-year]', String(new Date().getFullYear()));
 })();

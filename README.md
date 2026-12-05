@@ -32,7 +32,7 @@ While a value is still in [brackets], it shows as-is on the page and links that 
 
 Already set: `email` (besasonos@gmail.com: "Send an email" button, form fallback, privacy page), `whatsappNumber` (+351 925 673 825: "Message on WhatsApp" button), and `setupPrice` / `monthlyPrice` as "Fixed fee" / "Monthly fee", quoted after the free audit. Put amounts there if you want to publish prices.
 
-`location` in `config.js` (Plaça del Mercat 24, El Clot, Barcelona) is shown in the hero and the contact section. Legal details (`legal` in `config.js`) feed the footer and the privacy page. The privacy policy itself still needs a gestor's review.
+`location` in `config.js` (Plaça del Mercat 24, Barcelona) is the headquarters and the only street address on the site (hero, contact section, footer, privacy page); `alsoIn` (Lisbon) is shown as a city only. `legal` in `config.js` holds the Portuguese sole-trader registration and a note that it is being transferred to Spain; update both once the transfer is done. The privacy policy itself still needs a gestor's review.
 
 ## Analytics
 
