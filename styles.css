@@ -1,4 +1,4 @@
-/* Ringside: near-black, one lime accent, sharp 1px lines. */
+/* RingSide: near-black, one lime accent, sharp 1px lines. */
 :root {
   --bg: #0F0F12;
   --surface: #16161A;
@@ -257,3 +257,6 @@ p { margin: 0; }
 .legal-updated { margin-top: 12px; font-size: 14px; color: var(--muted) !important; }
 .review-note { margin: 24px 0 8px; padding: 12px 14px; border: 1px dashed var(--violet); color: var(--text) !important; font-size: 14px; }
 .review-note .mock-tag { margin-right: 8px; }
+
+/* Slogan */
+.footer-slogan { margin: 6px 0 0; color: var(--text-2); font-size: 14px; }

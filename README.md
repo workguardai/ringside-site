@@ -1,4 +1,4 @@
-# Ringside: one-page site
+# RingSide: one-page site
 
 Static HTML/CSS/JS with no build step, no database and no secrets. Deployed on Vercel (project `ringside-site`) at https://ringside.urawise.eu/. Pushing `main` deploys; other branches get a preview URL.
 
@@ -8,7 +8,7 @@ Static HTML/CSS/JS with no build step, no database and no secrets. Deployed on V
 | `privacy.html` | Privacy policy, served at `/privacy` (draft, to be reviewed by a gestor) |
 | `config.js` | **Your settings**: contact email, calendar link, prices, WhatsApp, form endpoint, location, GA4 ID, legal details |
 | `site.js` | Fills values from `config.js` into both pages (prices, email, legal details, year) |
-| `main.js` | Booking/email/WhatsApp links, the contact form (sent to Ringside Scout, email fallback, spam field), GA4 after consent |
+| `main.js` | Booking/email/WhatsApp links, the contact form (sent to RingSide Scout, email fallback, spam field), GA4 after consent |
 | `styles.css` | Dark theme: near-black, lime accent, 1px lines |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `og-image.png` | Icons and social preview image |
 | `robots.txt`, `sitemap.xml`, `vercel.json` | SEO and hosting |
@@ -22,7 +22,7 @@ python3 -m http.server 4173 --directory ringside-site
 
 Then open http://localhost:4173. Locally `/privacy` is `/privacy.html`; Vercel serves both.
 
-The contact form only works from `ringside.urawise.eu`: Ringside Scout accepts posts from that origin only. On localhost and on Vercel preview URLs it shows "could not be sent" with the email fallback.
+The contact form only works from `ringside.urawise.eu`: RingSide Scout accepts posts from that origin only. On localhost and on Vercel preview URLs it shows "could not be sent" with the email fallback.
 
 ## Placeholders to fill in (all in `config.js`)
 
@@ -40,4 +40,4 @@ GA4 `G-V2EL07BWHQ` loads only after Accept (consent mode v2, basic). Events: `ct
 
 ## Form interests
 
-Ringside Scout accepts only `ads`, `website`, `ai` and `scout` as form interests. The labels on the page can change freely ("Ads (Google, Meta, ChatGPT and more)", "Website or SEO"), but a new value needs a matching change in Scout's `lib/inbound.ts` first, or the form returns an error.
+RingSide Scout accepts only `ads`, `website`, `ai` and `scout` as form interests. The labels on the page can change freely ("Ads (Google, Meta, ChatGPT and more)", "Website or SEO"), but a new value needs a matching change in Scout's `lib/inbound.ts` first, or the form returns an error.

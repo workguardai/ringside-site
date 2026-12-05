@@ -5,7 +5,7 @@
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
-  var SUBJECT = 'Ringside free ad audit';
+  var SUBJECT = 'RingSide free ad audit';
 
   /* ---------- Contact links ---------- */
   var mailTo = isSet(cfg.email) ? cfg.email : '';
@@ -25,11 +25,11 @@
   // WhatsApp only appears once a number is set
   document.querySelectorAll('[data-whatsapp]').forEach(function (a) {
     if (!isSet(cfg.whatsappNumber)) { a.hidden = true; return; }
-    a.href = 'https://wa.me/' + cfg.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent("Hi, I'd like a free ad audit from Ringside.");
+    a.href = 'https://wa.me/' + cfg.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent("Hi, I'd like a free ad audit from RingSide.");
     a.hidden = false;
   });
 
-  /* ---------- Contact form: sent to Ringside Scout, email as the fallback ---------- */
+  /* ---------- Contact form: sent to RingSide Scout, email as the fallback ---------- */
   var form = document.getElementById('contact-form');
   var err = form.querySelector('.form-error:not([data-form-rate]):not([data-form-fail])');
   var rateErr = form.querySelector('[data-form-rate]');

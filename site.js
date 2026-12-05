@@ -23,8 +23,8 @@
   });
 
   // Legal identification
-  fill('[data-legal-footer]', 'Ringside is a service of ' + legal.name + ', ' + legal.form + ', ' + legal.taxId + ' · ' + legal.address);
-  fill('[data-legal-full]', 'Ringside is a service of ' + legal.name + ', ' + legal.form + ' with ' + legal.taxId + ', ' + legal.address + ', ' + legal.country + '.');
+  fill('[data-legal-footer]', 'RingSide is a service of ' + legal.name + ', ' + legal.form + ', ' + legal.taxId + ' · ' + legal.address);
+  fill('[data-legal-full]', 'RingSide is a service of ' + legal.name + ', ' + legal.form + ' with ' + legal.taxId + ', ' + legal.address + ', ' + legal.country + '.');
 
   fill('[data-year]', String(new Date().getFullYear()));
 })();
