@@ -4,7 +4,7 @@ Static HTML/CSS/JS with no build step, no database and no secrets. Deployed on V
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page (English only): offer, how it works, examples, pricing, contact form |
+| `index.html` | The page (English only): offer, channels (Google, Meta, Microsoft, ChatGPT ads, SEO), how it works, examples, pricing, contact form |
 | `privacy.html` | Privacy policy, served at `/privacy` (draft, to be reviewed by a gestor) |
 | `config.js` | **Your settings**: contact email, calendar link, prices, WhatsApp, form endpoint, location, GA4 ID, legal details |
 | `site.js` | Fills values from `config.js` into both pages (prices, email, legal details, year) |
@@ -37,3 +37,7 @@ Already set: `email` (besasonos@gmail.com: "Send an email" button, form fallback
 ## Analytics
 
 GA4 `G-V2EL07BWHQ` loads only after Accept (consent mode v2, basic). Events: `cta_review_click` (booking buttons, with `location`), `contact_email`, `contact_whatsapp`, `cta_demo_click` (Scout demo link), `generate_lead` (form). In GA4, set Admin → Data retention to 14 months to match the privacy policy.
+
+## Form interests
+
+Ringside Scout accepts only `ads`, `website`, `ai` and `scout` as form interests. The labels on the page can change freely ("Ads (Google, Meta, ChatGPT and more)", "Website or SEO"), but a new value needs a matching change in Scout's `lib/inbound.ts` first, or the form returns an error.
