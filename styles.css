@@ -180,7 +180,8 @@ p { margin: 0; }
 .price-card h3 { font-size: 15px; font-family: var(--font-mono); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; color: var(--text-2); }
 .price { font: 700 clamp(30px, 3.6vw, 40px) var(--font-head); letter-spacing: -.03em; color: var(--accent); margin: 14px 0 12px; overflow-wrap: anywhere; }
 .price-unit { font: 500 14px var(--font-body); letter-spacing: 0; color: var(--text-2); }
-.price-card > p:last-child { color: var(--text-2); font-size: 15px; }
+.price-card > p:not(.price) { color: var(--text-2); font-size: 15px; }
+.price-card .price-note { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 
 /* How I work */
 .principles { list-style: none; padding: 0; margin: 48px 0 0; display: grid; gap: 0; border-top: 1px solid var(--line); }

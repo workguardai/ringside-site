@@ -3,15 +3,16 @@
 // page, and links that need it fall back to the contact section.
 window.RINGSIDE_CONFIG = {
   // Contact email: used by the "Send an email" button, the email fallback of the form and the privacy page
-  email: "[CONTACT_EMAIL]",
+  email: "besasonos@gmail.com",
   // Booking page for the free 15-minute audit (e.g. a Calendly or Google Calendar link)
   calendarLink: "[CALENDAR_LINK]",
-  // Prices shown in the Pricing section, e.g. "€390" and "€290/month"
-  setupPrice: "[SETUP_PRICE]",
-  monthlyPrice: "[MONTHLY_PRICE]",
+  // Shown as the headline of the Setup and Monthly cards in the Pricing section. Put an amount
+  // here (e.g. "€390", "€290/month") when you want to publish fixed prices.
+  setupPrice: "Fixed fee",
+  monthlyPrice: "Monthly fee",
   // WhatsApp number in international format, digits only (e.g. 34600111222). The WhatsApp button
   // only appears once this is set.
-  whatsappNumber: "[WHATSAPP NUMBER]",
+  whatsappNumber: "351925673825",
   // Where the contact form is sent: Ringside Scout's inbound endpoint. If empty, the form opens
   // the visitor's email app instead.
   inboundUrl: "https://scout.urawise.eu/api/inbound",

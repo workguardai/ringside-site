@@ -28,10 +28,9 @@ The contact form only works from `ringside.urawise.eu`: Ringside Scout accepts p
 
 While a value is still in [brackets], it shows as-is on the page and links that need it fall back to the contact form.
 
-1. `email` → `[CONTACT_EMAIL]`: the "Send an email" button, the form's email fallback and the privacy page
-2. `calendarLink` → `[CALENDAR_LINK]`: every "Book a free audit" button and the top banner
-3. `setupPrice` → `[SETUP_PRICE]` and `monthlyPrice` → `[MONTHLY_PRICE]`: the Pricing section
-4. `whatsappNumber` → `[WHATSAPP NUMBER]`: the WhatsApp button appears only once this is set
+1. `calendarLink` → `[CALENDAR_LINK]`: every "Book a free audit" button and the top banner
+
+Already set: `email` (besasonos@gmail.com: "Send an email" button, form fallback, privacy page), `whatsappNumber` (+351 925 673 825: "Message on WhatsApp" button), and `setupPrice` / `monthlyPrice` as "Fixed fee" / "Monthly fee", quoted after the free audit. Put amounts there if you want to publish prices.
 
 `location` in `config.js` (Plaça del Mercat 24, El Clot, Barcelona) is shown in the hero and the contact section. Legal details (`legal` in `config.js`) feed the footer and the privacy page. The privacy policy itself still needs a gestor's review.
 
