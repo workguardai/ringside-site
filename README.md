@@ -30,13 +30,13 @@ While a value is still in [brackets], it shows as-is on the page and links that 
 
 1. `calendarLink` → `[CALENDAR_LINK]`: every "Book a free audit" button and the top banner
 
-Already set: `email` (besasonos@gmail.com: "Send an email" button, form fallback, privacy page), `whatsappNumber` (+351 925 673 825: "Message on WhatsApp" button), and `setupPrice` / `monthlyPrice` as "Fixed fee" / "Monthly fee", quoted after the free audit. Put amounts there if you want to publish prices.
+Already set: `email` (ringsideads@gmail.com: "Send an email" button, form fallback, privacy page), `phone` (+34 611 314 844: "Call" button), `whatsappNumber` (+351 925 673 825: "WhatsApp (messages only)" button only, never shown as a phone number), and `setupPrice` / `monthlyPrice` as "Fixed fee" / "Monthly fee", quoted after the free audit. Put amounts there if you want to publish prices.
 
-`location` in `config.js` (Plaça del Mercat 24, Barcelona) is the headquarters and the only street address on the site (hero, contact section, footer, privacy page); `alsoIn` (Lisbon) is shown as a city only. `legal` in `config.js` holds the Portuguese sole-trader registration and a note that it is being transferred to Spain; update both once the transfer is done. The privacy policy itself still needs a gestor's review.
+`location` in `config.js` (Plaça del Mercat 24, Barcelona) is the headquarters and the only street address on the site (hero, contact section, footer, privacy page). `legal` in `config.js` holds the Portuguese sole-trader registration and a note that it is being transferred to Spain; update both once the transfer is done. The privacy policy itself still needs a gestor's review.
 
 ## Analytics
 
-GA4 `G-V2EL07BWHQ` loads only after Accept (consent mode v2, basic). Events: `cta_review_click` (booking buttons, with `location`), `contact_email`, `contact_whatsapp`, `cta_demo_click` (Scout demo link), `generate_lead` (form). In GA4, set Admin → Data retention to 14 months to match the privacy policy.
+GA4 `G-V2EL07BWHQ` loads only after Accept (consent mode v2, basic). Events: `cta_review_click` (booking buttons, with `location`), `contact_email`, `contact_phone`, `contact_whatsapp`, `cta_demo_click` (Scout demo link), `generate_lead` (form). In GA4, set Admin → Data retention to 14 months to match the privacy policy.
 
 ## Form interests
 

@@ -28,9 +28,12 @@
     a.href = 'https://wa.me/' + cfg.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent("Hi, I'd like a free ad audit from RingSide.");
     a.hidden = false;
   });
-  // The note explaining the +351 number shows only while the WhatsApp number is Portuguese
-  document.querySelectorAll('[data-whatsapp-note]').forEach(function (p) {
-    p.hidden = !(isSet(cfg.whatsappNumber) && cfg.whatsappNumber.replace(/\D/g, '').indexOf('351') === 0);
+  // Call button only appears once a phone number is set
+  document.querySelectorAll('[data-phone-link]').forEach(function (a) {
+    if (!isSet(cfg.phone)) { a.hidden = true; return; }
+    a.href = 'tel:+' + cfg.phone.replace(/\D/g, '');
+    a.textContent = 'Call ' + cfg.phone;
+    a.hidden = false;
   });
 
   /* ---------- Contact form: sent to RingSide Scout, email as the fallback ---------- */
@@ -146,6 +149,7 @@
     if (a.hasAttribute('data-whatsapp')) track('contact_whatsapp');
     else if (a.hasAttribute('data-review-link')) track('cta_review_click', { location: a.getAttribute('data-review-link') || '' });
     else if (a.hasAttribute('data-email-link')) track('contact_email');
+    else if (a.hasAttribute('data-phone-link')) track('contact_phone');
   });
 
   function clearGaCookies() {
