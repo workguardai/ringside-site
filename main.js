@@ -25,7 +25,7 @@
   // WhatsApp only appears once a number is set
   document.querySelectorAll('[data-whatsapp]').forEach(function (a) {
     if (!isSet(cfg.whatsappNumber)) { a.hidden = true; return; }
-    a.href = 'https://wa.me/' + cfg.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent("Hi, I'd like a free ad audit from RingSide.");
+    a.href = 'https://wa.me/' + cfg.whatsappNumber.replace(/\D/g, '') + '?text=' + encodeURIComponent("Hi RingSide, interested in a free ad audit.");
     a.hidden = false;
   });
   // Call button only appears once a phone number is set
